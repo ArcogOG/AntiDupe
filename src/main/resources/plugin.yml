@@ -1,0 +1,5 @@
+name: TeamAntiDupe
+version: 1.0.0
+main: com.server.teamantidupe.TeamAntiDupe
+api-version: '1.21'
+description: Blocks UI Utils /team echest command desync exploits.
